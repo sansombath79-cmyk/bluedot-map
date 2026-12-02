@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "locations": {
+      ".read": true,
+      ".write": "auth != null && auth.token.admin === true",
+      "$locationId": {
+        ".validate": "newData.hasChildren(['name', 'lat', 'lng', 'type']) && newData.child('lat').isNumber() && newData.child('lat').val() >= -90 && newData.child('lat').val() <= 90 && newData.child('lng').isNumber() && newData.child('lng').val() >= -180 && newData.child('lng').val() <= 180 && (newData.child('type').val() === 'station' || newData.child('type').val() === 'warehouse') && (!newData.hasChild('network') || (newData.child('network').isString() && newData.child('network').val().length <= 40))"
+      }
+    },
+    "stationStatus": {
+      ".read": true,
+      "$stationId": {
+        ".write": "auth != null",
+        ".validate": "newData.hasChildren(['status', 'updatedAt']) && (newData.child('status').val() === 'available' || newData.child('status').val() === 'charging' || newData.child('status').val() === 'offline') && newData.child('updatedAt').isNumber() && (!newData.hasChild('note') || (newData.child('note').isString() && newData.child('note').val().length <= 120)) && (!newData.hasChild('reportCount') || (newData.child('reportCount').isNumber() && newData.child('reportCount').val() >= 0))"
+      }
+    },
+    "$other": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}
