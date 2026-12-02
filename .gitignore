@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & Firebase secrets
+.env
+.env.*
+firebase/serviceAccountKey.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Capacitor native build artifacts
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+ios/App/Pods/
+ios/App/build/

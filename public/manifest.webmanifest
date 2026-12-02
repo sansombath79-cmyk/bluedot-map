@@ -1,0 +1,26 @@
+{
+  "name": "Blue Dot EV Charger",
+  "short_name": "Blue Dot EV",
+  "description": "Laos nationwide EV charging station finder, battery telemetry, and route planner.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0ea5e9",
+  "background_color": "#f4fbff",
+  "categories": ["navigation", "travel", "utilities"],
+  "icons": [
+    {
+      "src": "/brand-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

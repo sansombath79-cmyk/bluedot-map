@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Blue Dot EV</string>
+    <string name="title_activity_main">Blue Dot EV</string>
+    <string name="package_name">com.bluedotev.laos</string>
+    <string name="custom_url_scheme">com.bluedotev.laos</string>
+</resources>
